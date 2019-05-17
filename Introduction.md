@@ -1,1 +1,1 @@
-Welcome to the Messaging wiki!
+# Welcome to the Messaging wiki!
